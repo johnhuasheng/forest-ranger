@@ -1,3 +1,21 @@
+# 森林守林人 · 生命进化实验室 5.0
+
+进入像素世界巡护、观察和拍摄动物，在岛屿环境中跟踪族群迁移与基因变化。保留不同版本的存档测试。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/forest-ranger/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/forest-ranger/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [架构说明](https://github.com/johnhuasheng/forest-ranger/blob/main/docs/%E6%9E%B6%E6%9E%84%E8%AF%B4%E6%98%8E.md)
+- [模拟核心](https://github.com/johnhuasheng/forest-ranger/blob/main/src/sim.js)
+- [前一版本](https://github.com/johnhuasheng/life-evolution-lab)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # 生命进化实验室
 
 **想玩**：双击 `打开游戏.bat`，或者直接双击 `dist\evolution.html`。
